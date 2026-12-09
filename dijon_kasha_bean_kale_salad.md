@@ -8,11 +8,11 @@ Ingredients
  * 1 bunch kale, de-stemmed & cut into bite-sized pieces
  * 1/4 cup sunflower seeds. shelled
  * 1/4 cup dried cranberries
- * 1 Tbso oil
+ * 1 Tbsp oil
 
 Dressing
 -----------
- * 1/4 cup
+ * 1/4 cup oil
  * 2 Tbsp balsamic vinegar
  * 1 Tbsp Dijon mustard
  * salt and pepper, to taste
